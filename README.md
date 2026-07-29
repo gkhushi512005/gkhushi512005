@@ -9,7 +9,7 @@ Hi, I'm **Khushi Gupta**, a Computer Science Engineering student passionate abou
 * Familiar with **Git, GitHub, REST APIs, and database management**
 * Currently preparing for **software development internships and entry-level opportunities**
 
-**Tech Stack:** JavaScript, TypeScript, React.js, Node.js, Express.js, MongoDB, Python, SQL, Git, GitHub
+
 <br>
 
 
